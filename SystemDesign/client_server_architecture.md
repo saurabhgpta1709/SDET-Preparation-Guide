@@ -1,4 +1,4 @@
-# Client-Server Architecture – Complete Guide for SDET 3 / SDET Lead
+# Client-Server Architecture – Complete Guide
 
 ## 1. What is Client-Server Architecture?
 
