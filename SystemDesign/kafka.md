@@ -1,4 +1,4 @@
-# Apache Kafka 
+# Apache Kafka
 
 ## 1. What is Apache Kafka?
 
